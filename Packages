@@ -910,3 +910,19 @@ Description: A tweak to get Spotify Premium for free, just like Spotilife
 Author: Eevee
 Name: EeveeSpotify
 
+Package: com.eevee.spotify
+Version: 7.5.1-20261218032206
+Architecture: iphoneos-arm64
+Maintainer: jaydenjcpy
+Installed-Size: 28684
+Depends: firmware (>= 16.1)
+Filename: ./debians/com.eevee.spotify_7.5.1-20261218032206_iphoneos-arm64.deb
+Size: 3695086
+MD5sum: e3f4017482f50195584fed6c96c0c744
+SHA1: 22f112494ddf3199570cf0d99b4283431b9180f1
+SHA256: e62cd688c176f1f7cdbf0b3feeca0af4c1ad205a65865905a5b211fa314ee00c
+Section: Tweaks
+Description: A tweak to get Spotify Premium for free, just like Spotilife
+Author: Eevee
+Name: EeveeSpotify
+
